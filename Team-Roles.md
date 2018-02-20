@@ -4,14 +4,8 @@ In here we will specific each of our team member's responsibility to accomplish 
 
 Team Roles:
 
-Character and map design: Shuo Qiang,  Xingtong Li
-
-Map development script: Shuo Qiang, Hui Gao
-
-Player and enemy movement script: Xingtong Li, Hui Gao, Heyi Sun, Xinkai Lin
-
-HP, EXP script: Heyi Sun, Xingtong Li
-
-NPC dialog script: Heyi Sun, Xinkai Lin
-
-Plot design, code and dialog review: Shuo Qiang, Hui Gao
+Shuo Qiang: map development script, review submitted code
+Xingtong Li: character design, map design, EXP script
+Hui Gao: UI design, map development script
+Heyi Sun: player movement, HP/MP script 
+Xinkai Lin: Enemy AI, NPC dialog script 
