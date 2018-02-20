@@ -4,7 +4,7 @@ In here we will specific each of our team member's responsibility to accomplish 
 
 Team Roles:
 
-Shuo Qiang: map development script, review submitted code
+Shuo Qiang: map design, review submitted code
 
 Xingtong Li: character design, map design, EXP script
 
