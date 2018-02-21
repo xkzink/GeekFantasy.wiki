@@ -12,4 +12,4 @@ Hui Gao: UI design, map development script
 
 Heyi Sun: player movement, HP/MP script 
 
-Xinkai Lin: Enemy AI, NPC dialog script 
+Xinkai Lin: Enemy AI(chase and attack character), NPC dialog script(conversation between NPC and character)
