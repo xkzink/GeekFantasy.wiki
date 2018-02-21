@@ -6,7 +6,7 @@ Team Roles:
 
 Shuo Qiang: map development script, map design, review submitted code
 
-Xingtong Li: map design, character design, EXP script
+Xingtong Li: Design and make the outdoor and indoor map, draw and design the character, write the EXP script to achieve level up of the character and also set the EXP UI.
 
 Hui Gao: UI design, map development script
 
