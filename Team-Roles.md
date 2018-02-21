@@ -10,6 +10,6 @@ Xingtong Li: Design and make the outdoor and indoor map, draw and design the cha
 
 Hui Gao: UI design, map development script
 
-Heyi Sun: player movement, HP/MP script 
+Heyi Sun: Realize the player movement, HP/MP system, Camera tracking and add some appropriate pieces of music for the game.
 
 Xinkai Lin: Enemy AI(chase and attack character), NPC dialog script(conversation between NPC and character)
