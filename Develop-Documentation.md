@@ -1,10 +1,12 @@
 ## Wiki of Geek Fantasy 
  
 1. Enemy.cs 
+
 **start() **                 
 Set the health of all the enemies to 10 update() Measure the distance between player and enemy. If the distance is smaller than 15, the enemy will move towards the figure. Detect the direction of the movement and change the appropriate animation. 
  
 2. Player.cs 
+
 **start()** 
 Set the life value of the figure. Find all the enemy game_objects and save them in an Array. 
 **update()** 
