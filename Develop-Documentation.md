@@ -1,4 +1,4 @@
-                                               # Wiki of Geek Fantasy 
+# Wiki of Geek Fantasy 
  
 ### 1. Enemy.cs 
 
