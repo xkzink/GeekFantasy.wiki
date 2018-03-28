@@ -4,9 +4,9 @@ In here we will specific each of our team member's responsibility to accomplish 
 
 Team Roles:
 
-Shuo Qiang: map development script, building and indoor map design
+Shuo Qiang: map development script, building, NPC, enemy and indoor map design, code reviewer
 
-Xingtong Li: Design and make the outdoor and indoor map, draw and design the character, write the EXP script to achieve level up of the character and also set the EXP UI, review submitted code
+Xingtong Li: Design and make the outdoor and indoor map, draw and design the character, write the EXP script to achieve level up of the character and also set the EXP UI
 
 Hui Gao: UI design(game loading and menu option), map development script
 
