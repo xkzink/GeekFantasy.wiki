@@ -56,7 +56,7 @@ If it is the first time that we talk with the professor, then the professor will
 
 ### 6. Gamemange.cs 
 
-**pause() ** 
+**pause()** 
 
 Pause the game and active the menu 
 
