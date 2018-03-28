@@ -1,4 +1,4 @@
-## Wiki of Geek Fantasy 
+                                               #   Wiki of Geek Fantasy 
  
 ### 1. Enemy.cs 
 
@@ -24,7 +24,7 @@ Use a Ray to detect if the figure is moving to other colliders. Return a bool va
 
 Instantiate the bullet (which is actually a book) and shoot it. It will detroy in 1s. 
  
-3. UIManager.cs 
+### 3. UIManager.cs 
 
 **start()**  
 
@@ -34,7 +34,7 @@ Initiate necessary variable.
 
 Update the health for the Slider. Level up the figure when the score is enough.   Update an show the attack number of the figure. 
  
-4. Bullet.cs 
+### 4. Bullet.cs 
 
 **update()** 
 
@@ -44,7 +44,7 @@ Move the bullet’s instance to the direction of figure.
 
 Judge which enemy the bullet touches. Decrease the health for that enemy. If The figure kill the enemy and then get the bonus. 
  
-5. NPC.cs
+### 5. NPC.cs
 
 **start()** 
 
@@ -54,7 +54,7 @@ Add all the NPCs to a list.
 
 If it is the first time that we talk with the professor, then the professor will give us some Instructions and bonus. If it is the second time, then the professor will say something trivial. 
 
-6. Gamemange.cs 
+### 6. Gamemange.cs 
 
 **pause() ** 
 
