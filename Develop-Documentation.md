@@ -68,18 +68,19 @@ Continue the game and hide the menu
 
 Call the unpause() 
 
-**Stop() ** 
+**Stop()** 
 
 Call the pause() 
 
-**ViewControl() **
+**ViewControl()**
 
 Pause the game and active the control panel 
 
 **UnViewControl()**   
 
 Hide the control menu and continue the game 8. IntroManager.cs Functions Intro()  Active the intro menu and pause the game 
-**Unintro() **
+
+**Unintro()**
 
 Inactive the intro menu and continue the game 
  
