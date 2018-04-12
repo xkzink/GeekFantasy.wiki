@@ -35,6 +35,6 @@ The target is to test the process of driving the car in the map of game.
 
 As a player I will move the role into the building and leave the building by go through the door to achieve switching the scenes.
 
-## User Case of NPC System:
+## User Case of NPC(non-player-character) System:
 
-As a user I will walk up to a NPC and have a conversation with him by press key T, when the conversation end I will gain scores from him/her, but it’s limit to one time per NPC. After that, I can tell to NPC by press key T but will not gain anything.
+As a user I will walk up to a NPC(non-play-character) which will display as a professor (male/female), and I can have a conversation with him by press key T. When the conversation end, I will gain scores from him/her, but it’s limit to one time per NPC(non-player-character). After that, when you press T, there will be a conversation showing, but you will not gain anything.
