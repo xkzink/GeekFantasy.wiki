@@ -22,9 +22,9 @@ As a player, I will get close to the car in the parking place which is in the bo
 The target is to test the process of driving the car in the map of game.
 
 ### Testing Procedure:
-	1. In the parking place which locating at the bottom left of the map, there exist a blue car. Move the figure near the car and press 'F', the figure will move inside the car. If you press 'F' again you will get off.
+1. In the parking place which locating at the bottom left of the map, there exist a blue car. Move the figure near the car and press 'F', the figure will move inside the car. If you press 'F' again you will get off.
 
-	2. After getting in the car, you can press 'W' to move the car forward, or press 'S' to move the car backward. Your can press 'W'+'A' together to make the car turn upper left, or press 'W'+'D' together to make the car turn upper right, or press 'S'+'A' together to reverse the car and turn left, or press 'S'+'D' together to reverse the car and turn right.
+2. After getting in the car, you can press 'W' to move the car forward, or press 'S' to move the car backward. Your can press 'W'+'A' together to make the car turn upper left, or press 'W'+'D' together to make the car turn upper right, or press 'S'+'A' together to reverse the car and turn left, or press 'S'+'D' together to reverse the car and turn right.
 
 ### Expected Outcome:
 
