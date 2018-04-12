@@ -37,4 +37,4 @@ As a player I will move the role into the building and leave the building by go 
 
 ## User Case of NPC(non-player-character) System:
 
-As a player I will walk up to a NPC(non-play-character) which will display as a professor (male/female), and I can have a conversation with him by press key T. When the conversation end, I will gain scores from him/her, but it’s limit to one time per NPC(non-player-character). After that, when you press T, there will be a conversation showing, but you will not gain anything.
+As a player I will walk up to a professor NPC(non-play-character) and have a conversation with him by pressing the T key. When the conversation ends, my score will increase, but it’s limited to one time per NPC(non-player-character). When I press T after that, the professor will still have a conversation with me, but I will not receive any points.
