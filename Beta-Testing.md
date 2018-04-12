@@ -28,9 +28,9 @@ The target is to test the process of driving the car in the map of game.
 
 ### Expected Outcome:
 
-	1. After pressing 'F', the figure should enter the car, the camera's center should now be that car. The figure should disappear.
+1. After pressing 'F', the figure should enter the car, the camera's center should now be that car. The figure should disappear.
 
-	2. After entering the car, user will press 'W' and 'S' keys to control the car drive forward and backward. Also, the user should be able to turn left and right with A' and 'D' while pressing 'W' or 'S'. 
+2. After entering the car, user will press 'W' and 'S' keys to control the car drive forward and backward. Also, the user should be able to turn left and right with A' and 'D' while pressing 'W' or 'S'. 
 
 ## User Case of Scene Switch:
 
