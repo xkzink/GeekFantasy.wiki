@@ -33,7 +33,8 @@ To interact with the NPC, simply press ‘T’ and communicate with him/her. He/
 
 To use the inventory system, press 'Q' to open the inventory. Then press 'A' and 'D' to change the chosen item. If you want to use the item, press 'space'. Also, you can pick up the items on the map by touching it.
 
-There will be items design as book for you to pick-up. Use them to give you a different attack mode. The black book will give a new ability, you can then press 'R' to attack. The white book will update your current attack mode from single attack to range attack.
+There will be items design as book for you to pick-up. Use them to give you a different attack mode. The black book will give a new ability, you can then press 'R' to attack. The white book will update your current attack mode from single attack to range attack. 
+In addition, there will be heal item design as heart, when you use it, you will gain more life points.
 
 To eliminate unknown creatures, walk near and face towards it. Press space bar on the keyboard to release the bullet. Be careful not to walk too closed to prevent getting injured.
 
