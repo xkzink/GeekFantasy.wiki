@@ -45,7 +45,7 @@ To start a new game, pause, save, reload or quit, click on the ‘menu’ bar lo
 ## Issue:
 Here is the link to the issues page: https://github.com/kai123456/GeekFantasy/issues
 
-In here, you can click on the New issue button at the right side to create a new issue with a Title and leave a comment. Then, you can label it as type bug. Finally, submit new issue.
+In here, you can click on the New issue button at the right side to create a new issue with a Title and leave a comment. Then, you can find the Labels option at the right side, and label it as type bug. Finally, submit new issue.
 
 
 ## Feedback form:
