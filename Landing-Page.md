@@ -50,7 +50,9 @@ In here, you can click on the New issue button at the right side to create a new
 
 ## Additional Information:
 * You can control the player to walk around all the maps to check the collision system (for example if you can walk through a wall, a poll or any unreasonable objects, it would be considered as a bug).
-* You can test the driving car
+* You can find the sport car to check the driving system.
+* You can find the items (books, hearts) on the map and check the inventory system.
+* You can try to attack the enemies to test the battle system.
 
 ## Feedback form:
 [Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSes-O4V2k0FUIGVaxx-Hpy1Gqkxm93MPiRoxC7nplUshojpJw/viewform)
