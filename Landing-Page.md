@@ -9,11 +9,11 @@ In this labyrinth of mystery, the truth will slowly reveal itself through step b
 Of course, do be careful. Do not get injured by the unknown creatures.
 
 ## Game Features:
-• The protagonist can move by two modes: walking and driving.
-• Pixel-style images and music, a retro style evoked childhood memories.
-• Suitable for player that good at observation and dare to try.
-• Interactive NPC, different kinds of creature, inventory box, many item for exploration.
-•Save and reload game.
+* The protagonist can move by two modes: walking and driving.
+* Pixel-style images and music, a retro style evoked childhood memories.
+* Suitable for player that good at observation and dare to try.
+* Interactive NPC, different kinds of creature, inventory box, many item for exploration.
+* Save and reload game.
 
 ## Game Instruction:
 Download the proper version of game. ( .app for mac, .exe for windows)
