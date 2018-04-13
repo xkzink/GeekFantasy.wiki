@@ -27,11 +27,13 @@ The parking lot is located at the lower left portion of the main map. You can dr
 To drive a car, you should move the figure close to the car and press 'F'. The figure will move inside the car. If you press 'F' again you will get off.
 After getting in the car, you can press 'W' to move the car forward, or press 'S' to move the car backward. You can press 'W'+'A' together to make the car turn toward left, or press 'W'+'D' together to make the car turn towards right, or press 'S'+'A' together to reverse the car towards left, or press 'S'+'D' together to reverse the car towards right.
 
-All of the buildings are designed with a door. You can simply walk in the door and now the character is landed on the indoor map. You can walk around and find the NPCs and enemies inside.
+All of the buildings are designed with a door. You can simply walk in the door and now the character is landed on the indoor map. You can walk around and find the NPCs(non-player-character) and enemies inside.
 
 To interact with the NPC, simply press ‘T’ and communicate with him/her. He/She will give you something to improve either your attack power or your score.
 
 To use the inventory system, press 'Q' to open the inventory. Then press 'A' and 'D' to change the chosen item. If you want to use the item, press 'space'. Also, you can pick up the items on the map by touching it.
+
+There will be items design as book for you to pick-up. Use them to give you a different attack mode. The black book will give a new ability, you can then press 'R' to attack. The white book will update your current attack mode from single attack to range attack.
 
 To eliminate unknown creatures, walk near and face towards it. Press space bar on the keyboard to release the bullet. Be careful not to walk too closed to prevent getting injured.
 
