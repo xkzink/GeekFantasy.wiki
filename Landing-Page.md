@@ -1,5 +1,5 @@
 ## Download Instruction:
-Go on this link: https://drive.google.com/open?id=1L_YDw00WrgDhkausWt_SE-QM9gdPZxXb and download the proper version of the game. ( .app for mac, .exe for windows). Double click to open the application. Select your desired resolution and click play to open the game.
+Go on this link: https://drive.google.com/open?id=1L_YDw00WrgDhkausWt_SE-QM9gdPZxXb and download the proper version of the game(MAC or WINDOW). 
 
 ## Game Description:
 Geek Fantasy is an adventure RPG game.
@@ -19,6 +19,7 @@ Of course, do be careful. Do not get injured by the unknown creatures.
 * Save and reload the game.
 
 ## Game Instruction:
+Double click to open the folder you have download, then double click to open the application (.app file for mac, .exe file for window). Select your desired resolution and click play to open the game.
 Start the game and click on ‘start’ button. Read the introduction and press 'C' to begin.
 Press ‘W’, ‘S’, ‘A’ and ‘D’ on the keyboard to move the character up, down, left and right respectively.
 After walking out of the dormitory, the character will land on the main map.
