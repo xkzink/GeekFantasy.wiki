@@ -49,6 +49,7 @@ In here, you can click on the New issue button at the right side to create a new
 
 
 ## Additional Information:
+* You should click the control menu on the right top to check on how to play.
 * You can control the player to walk around all the maps to check the collision system (for example if you can walk through a wall, a poll or any unreasonable objects, it would be considered as a bug).
 * You can find the sport car to check the driving system.
 * You can find the items (books, hearts) on the map and check the inventory system.
