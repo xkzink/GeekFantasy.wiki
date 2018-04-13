@@ -55,6 +55,7 @@ In here, you can click on the New issue button at the right side to create a new
 * You can find the items (books, hearts) on the map and check the inventory system.
 * You can try to attack the enemies to test the battle system.
 * You can control the player to walk through the door to check the scene switch, there is also a fading in and fading out effect.
+* When you next to the professor NPC(non-player-character), you can press T to have a conversation with them as well as gain points.
 
 ## Feedback form:
 [Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSes-O4V2k0FUIGVaxx-Hpy1Gqkxm93MPiRoxC7nplUshojpJw/viewform)
