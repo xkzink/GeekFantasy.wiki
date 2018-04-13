@@ -12,31 +12,33 @@ Of course, do be careful. Do not get injured by the unknown creatures.
 * The protagonist can move by two modes: walking and driving.
 * Pixel-style images and music, a retro style evoked childhood memories.
 * Suitable for player that good at observation and dare to try.
-* Interactive NPC, different kinds of creature, inventory box, many item for exploration.
-* Save and reload game.
+* Interactive NPC, different kinds of creature, inventory box, many items for exploration.
+* Save and reload the game.
 
 ## Game Instruction:
-Download the proper version of game. ( .app for mac, .exe for windows)
+Download the proper version of the game. ( .app for mac, .exe for windows)
 Start the application and click on ‘start’ button.
 Press ‘W’, ‘S’, ‘A’ and ‘D’ on the keyboard to move the character up, down, left and right respectively.
 After walking out of the dormitory, the character will land on the main map.
-Parking lot is located at the lower left portion of the main map. You can drive the car to increase the moving speed of the character.
+The parking lot is located at the lower left portion of the main map. You can drive the car to increase the moving speed of the character.
 To drive a car, you should move the figure close to the car and press 'F'. The figure will move inside the car. If you press 'F' again you will get off.
 After getting in the car, you can press 'W' to move the car forward, or press 'S' to move the car backward. You can press 'W'+'A' together to make the car turn toward left, or press 'W'+'D' together to make the car turn towards right, or press 'S'+'A' together to reverse the car towards left, or press 'S'+'D' together to reverse the car towards right.
 
-All of the building are designed with a door. You can simply walk into the door and now the character is landed on the indoor map. You can walk around and find the NPCs and enemies inside.
+All of the buildings are designed with a door. You can simply walk in the door and now the character is landed on the indoor map. You can walk around and find the NPCs and enemies inside.
 
 To interact with the NPC, simply press ‘T’ and communicate with him/her. He/She will give you something to improve either your attack power or your score.
 
+To use the inventory system, press 'Q' to open the inventory. Then press 'A' and 'D' to change the chosen item. If you want to use the item, press 'space'. Also, you can pick up the items on the map by touching it.
+
 To eliminate unknown creatures, walk near and face towards it. Press space bar on the keyboard to release the bullet. Be careful not to walk too closed to prevent getting injured.
 
-Final boss is located at Davis Hall, which is designed to settled at the upper right of our map.
+Finally, the boss is located at Davis Hall, which is designed to settle at the upper right of our map.
 
 ‘Game Over’ will be displayed if you die due to injury.
 
 ‘You Graduate’ will be displayed after you eliminated the final boss.
 
-To get help of how to control the figure, click on ‘controls’ bar located on the upper right of the scene. After reading, click on the “close’ bar to continue with the game.
+To get the help of how to control the figure, click on ‘controls’ bar located on the upper right of the scene. After reading, click on the “close’ bar to continue with the game.
 
 To start a new game, pause, save, reload or quit, click on the ‘menu’ bar located on the upper right of the scene, then choose your option and click on it to achieve the option you want.
 
