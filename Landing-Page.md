@@ -1,4 +1,7 @@
-## Game description:
+## Download Instruction:
+Go on this link: https://drive.google.com/open?id=1L_YDw00WrgDhkausWt_SE-QM9gdPZxXb and download the proper version of the game. ( .app for mac, .exe for windows). Double click to open the application. Select your desired resolution and click play to open the game.
+
+## Game Description:
 Geek Fantasy is an adventure RPG game.
 The game player wakes up in his dormitory, to find himself in the college he once was in.
 
@@ -16,7 +19,6 @@ Of course, do be careful. Do not get injured by the unknown creatures.
 * Save and reload the game.
 
 ## Game Instruction:
-Go on this link: https://drive.google.com/open?id=1L_YDw00WrgDhkausWt_SE-QM9gdPZxXb and download the proper version of the game. ( .app for mac, .exe for windows). Double click to open the application. Select your desired resolution and click play to open the game.
 Start the game and click on ‘start’ button. Read the introduction and press 'C' to begin.
 Press ‘W’, ‘S’, ‘A’ and ‘D’ on the keyboard to move the character up, down, left and right respectively.
 After walking out of the dormitory, the character will land on the main map.
