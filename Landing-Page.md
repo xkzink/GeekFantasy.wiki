@@ -1,4 +1,4 @@
-##Game description:
+## Game description:
 Geek Fantasy is an adventure RPG game.
 The game player wakes up in his dormitory, to find himself in the college he once was in.
 
