@@ -16,8 +16,8 @@ Of course, do be careful. Do not get injured by the unknown creatures.
 * Save and reload the game.
 
 ## Game Instruction:
-Go on this link: https://drive.google.com/open?id=1L_YDw00WrgDhkausWt_SE-QM9gdPZxXb and download the proper version of the game. ( .app for mac, .exe for windows). Double click to start the game.
-Start the application and click on ‘start’ button.
+Go on this link: https://drive.google.com/open?id=1L_YDw00WrgDhkausWt_SE-QM9gdPZxXb and download the proper version of the game. ( .app for mac, .exe for windows). Double click to open the application. Select your desired resolution and click play to open the game.
+Start the game and click on ‘start’ button.
 Press ‘W’, ‘S’, ‘A’ and ‘D’ on the keyboard to move the character up, down, left and right respectively.
 After walking out of the dormitory, the character will land on the main map.
 The parking lot is located at the lower left portion of the main map. You can drive the car to increase the moving speed of the character.
