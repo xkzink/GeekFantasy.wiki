@@ -1,0 +1,44 @@
+##Game description:
+Geek Fantasy is an adventure RPG game.
+The game player wakes up in his dormitory, to find himself in the college he once was in.
+
+In the adventure, he encounters all kinds of unknown creatures, each of which could have easily "plunder" his body. He can only continue exploring and try gaining more power in order to kill the final boss, and finally graduate from that school. 
+
+In this school where danger is lurking at every corner, where are all the unknown creatures hiding? Is there anyone who can help him escape faster? How powerful is the formidable final boss? 
+In this labyrinth of mystery, the truth will slowly reveal itself through step by step interaction and exploration.
+Of course, do be careful. Do not get injured by the unknown creatures.
+
+##Game Features:
+• The protagonist can move by two modes: walking and driving.
+• Pixel-style images and music, a retro style evoked childhood memories.
+• Suitable for player that good at observation and dare to try.
+• Interactive NPC, different kinds of creature, inventory box, many item for exploration.
+•Save and reload game.
+
+##Game Instruction:
+Download the proper version of game. ( .app for mac, .exe for windows)
+Start the application and click on ‘start’ button.
+Press ‘W’, ‘S’, ‘A’ and ‘D’ on the keyboard to move the character up, down, left and right respectively.
+After walking out of the dormitory, the character will land on the main map.
+Parking lot is located at the lower left portion of the main map. You can drive the car to increase the moving speed of the character.
+To drive a car, you should move the figure close to the car and press 'F'. The figure will move inside the car. If you press 'F' again you will get off.
+After getting in the car, you can press 'W' to move the car forward, or press 'S' to move the car backward. You can press 'W'+'A' together to make the car turn toward left, or press 'W'+'D' together to make the car turn towards right, or press 'S'+'A' together to reverse the car towards left, or press 'S'+'D' together to reverse the car towards right.
+
+All of the building are designed with a door. You can simply walk into the door and now the character is landed on the indoor map. You can walk around and find the NPCs and enemies inside.
+
+To interact with the NPC, simply press ‘T’ and communicate with him/her. He/She will give you something to improve either your attack power or your score.
+
+To eliminate unknown creatures, walk near and face towards it. Press space bar on the keyboard to release the bullet. Be careful not to walk too closed to prevent getting injured.
+
+Final boss is located at Davis Hall, which is designed to settled at the upper right of our map.
+
+‘Game Over’ will be displayed if you die due to injury.
+
+‘You Graduate’ will be displayed after you eliminated the final boss.
+
+To get help of how to control the figure, click on ‘controls’ bar located on the upper right of the scene. After reading, click on the “close’ bar to continue with the game.
+
+To start a new game, pause, save, reload or quit, click on the ‘menu’ bar located on the upper right of the scene, then choose your option and click on it to achieve the option you want.
+
+##Feedback form:
+https://docs.google.com/forms/d/e/1FAIpQLSes-O4V2k0FUIGVaxx-Hpy1Gqkxm93MPiRoxC7nplUshojpJw/viewform 
