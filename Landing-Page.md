@@ -8,14 +8,14 @@ In this school where danger is lurking at every corner, where are all the unknow
 In this labyrinth of mystery, the truth will slowly reveal itself through step by step interaction and exploration.
 Of course, do be careful. Do not get injured by the unknown creatures.
 
-##Game Features:
+## Game Features:
 • The protagonist can move by two modes: walking and driving.
 • Pixel-style images and music, a retro style evoked childhood memories.
 • Suitable for player that good at observation and dare to try.
 • Interactive NPC, different kinds of creature, inventory box, many item for exploration.
 •Save and reload game.
 
-##Game Instruction:
+## Game Instruction:
 Download the proper version of game. ( .app for mac, .exe for windows)
 Start the application and click on ‘start’ button.
 Press ‘W’, ‘S’, ‘A’ and ‘D’ on the keyboard to move the character up, down, left and right respectively.
@@ -40,5 +40,5 @@ To get help of how to control the figure, click on ‘controls’ bar located on
 
 To start a new game, pause, save, reload or quit, click on the ‘menu’ bar located on the upper right of the scene, then choose your option and click on it to achieve the option you want.
 
-##Feedback form:
-https://docs.google.com/forms/d/e/1FAIpQLSes-O4V2k0FUIGVaxx-Hpy1Gqkxm93MPiRoxC7nplUshojpJw/viewform 
+## Feedback form:
+[Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSes-O4V2k0FUIGVaxx-Hpy1Gqkxm93MPiRoxC7nplUshojpJw/viewform)
