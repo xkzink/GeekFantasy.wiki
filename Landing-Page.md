@@ -16,7 +16,7 @@ Of course, do be careful. Do not get injured by the unknown creatures.
 * Save and reload the game.
 
 ## Game Instruction:
-Download the proper version of the game. ( .app for mac, .exe for windows)
+Go on this link: https://drive.google.com/open?id=1L_YDw00WrgDhkausWt_SE-QM9gdPZxXb and download the proper version of the game. ( .app for mac, .exe for windows). Double click to start the game.
 Start the application and click on ‘start’ button.
 Press ‘W’, ‘S’, ‘A’ and ‘D’ on the keyboard to move the character up, down, left and right respectively.
 After walking out of the dormitory, the character will land on the main map.
