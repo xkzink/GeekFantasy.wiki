@@ -1,5 +1,9 @@
 ## Download Instruction:
-Go on this link: https://drive.google.com/open?id=1L_YDw00WrgDhkausWt_SE-QM9gdPZxXb and download the proper version of the game (MAC or WINDOW). 
+Go on this link: https://drive.google.com/open?id=1L_YDw00WrgDhkausWt_SE-QM9gdPZxXb and download the proper version of the game (MAC or WINDOW). Unzip it if is a zip file.
+
+For unzip instruction, follow the link, WINDOW: https://support.microsoft.com/en-us/help/14200/windows-compress-uncompress-zip-files
+
+MAC:https://support.apple.com/kb/PH25411?locale=zh_CN&viewlocale=en_US
 
 ## Game Description:
 Geek Fantasy is an adventure RPG game.
