@@ -48,5 +48,9 @@ Here is the link to the issues page: https://github.com/kai123456/GeekFantasy/is
 In here, you can click on the New issue button at the right side to create a new issue with a Title and leave a comment. Then, you can find the Labels option at the right side, and label it as type bug. Finally, submit new issue.
 
 
+## Additional Information:
+* You can control the player to walk around all the maps to check the collision system (for example if you can walk through a wall, a poll or any unreasonable objects, it would be considered as a bug).
+* You can test the driving car
+
 ## Feedback form:
 [Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSes-O4V2k0FUIGVaxx-Hpy1Gqkxm93MPiRoxC7nplUshojpJw/viewform)
