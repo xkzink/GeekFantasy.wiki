@@ -43,7 +43,8 @@ To get the help of how to control the figure, click on ‘controls’ bar locate
 To start a new game, pause, save, reload or quit, click on the ‘menu’ bar located on the upper right of the scene, then choose your option and click on it to achieve the option you want.
 
 ## Issue:
-Here is the link to the issue page: https://github.com/kai123456/GeekFantasy/issues
+Here is the link to the issues page: https://github.com/kai123456/GeekFantasy/issues
+In here, you can click on the New issue button to create a new issue with a Title and leave a comment. Finally, label it as type bug.
 
 
 ## Feedback form:
