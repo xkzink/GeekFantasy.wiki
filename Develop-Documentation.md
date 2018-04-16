@@ -14,7 +14,7 @@ Set the life value of the figure. Find all the enemy game_objects and save them 
 
 **update()** 
 
-If ”space” is pressed, then the player will call the attack(). Then the script will measure the distance between figure and every enemy. If the distance <2.2, the life will decrease by 2 and the figure will be bounced off. When the figure is being bouncing, we set the variable to false and the player cannot move the figure. Meanwhile, we will call hitself() to detect if the figure is bouncing to other collider. If so, the we will stop bouncing and enable the movement. 
+If ”space” is pressed, then the player will call the attack(). Then the script will measure the distance between figure and every enemy. If the distance <2.2, the life will decrease by 2 and the figure will be bounced off. When the figure is being bounced, we set the variable to false and the player cannot move the figure. Meanwhile, we will call hitself() to detect if the figure is bouncing to other colliders. If so, we will stop bouncing and enable the movement. 
 
 **hitself()** 
 
@@ -22,7 +22,7 @@ Use a Ray to detect if the figure is moving to other colliders. Return a bool va
 
 **attack()** 
 
-Instantiate the bullet (which is actually a book) and shoot it. It will detroy in 1s. 
+Instantiate the bullet (which is actually a book) and shoot it. It will destroy in 1s. 
  
 ### 3. UIManager.cs 
 
@@ -32,17 +32,17 @@ Initiate necessary variable.
 
 **update()** 
 
-Update the health for the Slider. Level up the figure when the score is enough.   Update an show the attack number of the figure. 
+Update the health for the Slider. Level up the figure when the score is enough.   Update and show the attack number of the figure. 
  
 ### 4. Bullet.cs 
 
 **update()** 
 
-Move the bullet’s instance to the direction of figure. 
+Move the bullet’s instance to the direction of the figure. 
 
 **OnTriggerEnter2D()** 
 
-Judge which enemy the bullet touches. Decrease the health for that enemy. If The figure kill the enemy and then get the bonus. 
+Judge which enemy the bullet touches. Decrease the health of that enemy. If The figure kills the enemy and then get the bonus. 
  
 ### 5. NPC.cs
 
@@ -74,7 +74,7 @@ Call the pause()
 
 **ViewControl()**
 
-Pause the game and active the control panel 
+Pause the game and activate the control panel 
 
 **UnViewControl()**   
 
